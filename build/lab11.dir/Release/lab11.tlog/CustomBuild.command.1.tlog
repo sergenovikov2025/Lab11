@@ -1,0 +1,10 @@
+^C:\USERS\HETZE\DESKTOP\CSC216\LABS\REPO\LAB11\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/hetze/Desktop/CSC216/Labs/Repo/Lab11 -BC:/Users/hetze/Desktop/CSC216/Labs/Repo/Lab11/build --check-stamp-file C:/Users/hetze/Desktop/CSC216/Labs/Repo/Lab11/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
